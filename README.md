@@ -145,7 +145,7 @@ npm test
 
 ## 상세 문서
 
-- [포트폴리오: 기획, 설계 판단, 트러블슈팅, 검증과 한계](https://zohijin-k.github.io/#aquadex)
+- [포트폴리오: 기획, 설계 판단, 트러블슈팅, 검증과 한계](https://ijinzoh.github.io/#aquadex)
 - [프로젝트 상세 및 모든 화면](docs/PROJECT_DETAILS.md) · [Phase 1 도트 수조 기록](docs/PHASE1.md)
 - [기술 노트](docs/TECH_NOTES.md) · [아키텍처](docs/architecture.md) · [배경 분리](docs/segmentation.md) · [테스트](docs/testing.md)
 
